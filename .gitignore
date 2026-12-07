@@ -1,0 +1,6 @@
+node_modules/
+.next/
+.env*.local
+Doc/
+data/players.json
+public/uploads/

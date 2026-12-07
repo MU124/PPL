@@ -1,0 +1,5 @@
+Doc/
+.next/
+node_modules/
+.env*.local
+scratch/
